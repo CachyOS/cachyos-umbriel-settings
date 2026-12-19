@@ -14,11 +14,6 @@ center_on_overview_select = true
 match.app_id = '^dev\.noctalia\.(Noctalia(\.Settings)?|UmbrielSharePicker|UmbrielShortcuts|luciole-chooser)$'
 default_floating = true
 
-# A half-width tile clips Swash's Save and Copy controls.
-[[window_rule]]
-match.app_id = '^dev\.lemmy\.swash$'
-default_maximize = true
-
 [[window_rule]]
 match.title = '^Picture[- ]in[- ]Picture$'
 default_floating = true
