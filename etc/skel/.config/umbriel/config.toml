@@ -1,11 +1,16 @@
+# https://docs.noctalia.dev/umbriel/configuration/
 [include]
 files = [
-  "config/layout.toml",
-  "config/inputs.toml",
-  "config/general.toml",
-  "config/keybinds.toml",
-  "config/appearance.toml",
-  "config/animations.toml",
-  "config/workspaces.toml",
-  "config/overview.toml"
+    "config/layout.toml",
+    "config/inputs.toml",
+    "config/general.toml",
+    "config/keybinds.toml",
+    "config/appearance.toml",
+    "config/animations.toml",
+    "config/workspaces.toml",
+    "config/overview.toml",
 ]
+
+# Noctalia generates the palette after the first login.
+[include.optional]
+files = ["noctalia.toml"]

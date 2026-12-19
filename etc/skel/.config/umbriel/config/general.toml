@@ -1,15 +1,16 @@
-# Compositor basics
-# You can follow https://docs.noctalia.dev/umbriel/configuration/
-# But here is mostly defaults 
-
+# start-umbriel runs XDG autostart, including the shared Noctalia entry.
 [general]
 mod_key = "Super"
+show_cheatsheet = false  # Super+F1 or the keyboard button on the bar
 xwayland = true
 xwayland_native_resolution = true
 xwayland_xsettings = true
-nvidia_sync_workaround = false
-show_cheatsheet = false
-focus_on_activate = false
 attach_modal_dialogs = true
+focus_on_activate = false
 honor_restored_maximize = false
 
+[environment]
+# Select the Umbriel modules in cachyos-noctalia-settings.
+CACHYOS_NOCTALIA_PROFILE = "umbriel"
+# Let Qt follow the desktop color mode and use Luciole through the portal.
+QT_QPA_PLATFORMTHEME = "xdgdesktopportal"

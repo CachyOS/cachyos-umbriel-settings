@@ -1,6 +1,24 @@
-# "Look and feel" of compositor
-# Official documentation https://docs.noctalia.dev/umbriel/appearance/
-
+# https://docs.noctalia.dev/umbriel/appearance/
 [appearance]
+border_width = 2
+corner_radius = 14
 prefer_no_csd = true
 opaque_fullscreen = false
+
+# Fallback until the shell writes noctalia.toml.
+[colors.border]
+focused = "#4fd9e5"
+unfocused = "#3c494a"
+
+[appearance.blur]
+radius = 5
+
+[[window_rule]]
+match.app_id = '^(kitty|dev\.noctalia\.luciole(-chooser)?)$'
+blur = true
+
+[[layer_rule]]
+match.namespace = "^noctalia-(dock|panel|attached-panel|notification|osd|window-switcher)$"
+blur = true
+blur_ignore_alpha = 0.4
+blur_optimized = false

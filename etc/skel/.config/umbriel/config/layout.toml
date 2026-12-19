@@ -1,11 +1,26 @@
-# Compositor layouts
-# Could be 1 out of 4: "stacking", "scrolling", "master", "dwindle"
-# You can make presets for all 4, and apply 1 mode
-# Follows https://docs.noctalia.dev/umbriel/layout/
-
+# https://docs.noctalia.dev/umbriel/layout/
+# Super+Tab cycles layouts on the current workspace.
 [layout]
 mode = "scrolling"
+gap = 12
+extent_presets = [0.333, 0.5, 0.667, 1.0]
 
 [layout.scrolling]
+center_underfull_strip = true
 default_extent_fraction = 0.5
 center_on_overview_select = true
+
+[[window_rule]]
+match.app_id = '^dev\.noctalia\.(Noctalia(\.Settings)?|UmbrielSharePicker|UmbrielShortcuts|luciole-chooser)$'
+default_floating = true
+
+# A half-width tile clips Swash's Save and Copy controls.
+[[window_rule]]
+match.app_id = '^dev\.lemmy\.swash$'
+default_maximize = true
+
+[[window_rule]]
+match.title = '^Picture[- ]in[- ]Picture$'
+default_floating = true
+default_maximize = false
+default_position = { anchor = "bottom_right", x = 20, y = 20 }
