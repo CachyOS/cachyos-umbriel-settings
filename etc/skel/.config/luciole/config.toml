@@ -1,0 +1,9 @@
+# Noctalia supplies colors.toml. Leave the color scheme on Auto.
+[browser]
+view_mode = "grid"
+grid_icon_size = 64
+density = "comfortable"
+show_preview = false
+always_show_tab_bar = false
+operations_button = "busy"
+background_opacity = 0.94

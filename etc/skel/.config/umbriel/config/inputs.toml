@@ -1,18 +1,19 @@
-# `libinput` devices settings
-# Coulde be per-device, or general
-# Follows https://docs.noctalia.dev/umbriel/input/
-
+# https://docs.noctalia.dev/umbriel/input/
 [input]
+tiled_edge_resize = true
 middle_click_paste = false
 client_window_drag = false
 
+# Leave layout, variant and options unset to follow the system keymap.
+[input.keyboard]
+repeat_delay = 350
+repeat_rate = 30
+
 [input.touchpad]
 tap = true
+natural_scroll = true
 
-[input.mouse]
-natural_scroll = false
-sensitivity = 0.0
-
-[input.focus]
-follows_mouse = true
-hover_raises = true
+[input.cursor]
+theme = "Bibata-Modern-Ice"
+size = 24
+hide_when_typing = true

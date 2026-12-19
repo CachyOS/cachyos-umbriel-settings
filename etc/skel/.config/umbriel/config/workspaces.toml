@@ -1,6 +1,13 @@
-# Workspaces & Rules
-# WS rules could be declared via [[workspace]] directive
-# Learn more - https://docs.noctalia.dev/umbriel/workspaces/?section=workspace-rules#workspace-rules
-
+# https://docs.noctalia.dev/umbriel/workspaces/
+# Keep the default dynamic list per monitor. Number keys use --index.
 [workspaces]
-back_and_forth=true
+back_and_forth = true
+
+# Super+S summons a terminal if no windows have been set aside.
+[[scratchpad]]
+name = "quick"
+spawn_when_empty = "xdg-terminal-exec"
+hide_when_empty = true
+capture_launches = false
+layout.mode = "dwindle"
+layout.struts = { left = 160, right = 160, top = 84, bottom = 84 }
