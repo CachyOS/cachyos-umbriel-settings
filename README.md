@@ -13,10 +13,10 @@ The wallpaper sets the palette. **Super+X** opens the control center, where the 
 | [![Luciole and btop](screenshots/luciole.png)](screenshots/luciole.png) | [![Light theme](screenshots/light.png)](screenshots/light.png) |
 | **Quick terminal** | **Control center** |
 | [![Scratchpad](screenshots/scratchpad.png)](screenshots/scratchpad.png) | [![Noctalia control center](screenshots/control-center.png)](screenshots/control-center.png) |
-| **Noctalia Greeter** | **Luciole file picker** |
-| [![Umbriel selected at login](screenshots/greeter.png)](screenshots/greeter.png) | [![Saving from Swash in Luciole](screenshots/file-picker.png)](screenshots/file-picker.png) |
+| **Noctalia Greeter** | **Screenshot editor** |
+| [![Umbriel selected at login](screenshots/greeter.png)](screenshots/greeter.png) | [![Editing a screenshot in Noctalia](screenshots/annotate.png)](screenshots/annotate.png) |
 
-Captured in CachyOS under KVM at 1600×900. Tested with Umbriel 1.1.0, Noctalia 5.8.0, Luciole 1.2.0, Swash 1.5.1 and Noctalia Greeter 1.7.3.
+Captured in CachyOS under KVM. Tested with Umbriel 1.1.0, Noctalia 5.8.0, Luciole 1.2.0 and Noctalia Greeter 1.7.3.
 
 ## Try it on CachyOS
 
@@ -25,7 +25,7 @@ Use the three matching directories from the bundle or checkouts with the same ch
 | Directory | Files it provides |
 | --- | --- |
 | [cachyos-compositor-settings](https://github.com/CachyOS/cachyos-compositor-settings) | XDG autostart, Kanshi, Kitty, Fastfetch, GTK and fallback applications |
-| [cachyos-noctalia-settings](https://github.com/CachyOS/cachyos-noctalia-settings) | Noctalia profiles, greeter presets, btop theme selection and Swash integration |
+| [cachyos-noctalia-settings](https://github.com/CachyOS/cachyos-noctalia-settings) | Noctalia profiles, greeter presets, btop theme selection and screenshot settings |
 | [cachyos-umbriel-settings](etc/skel/.config/) | Compositor, keyboard shortcuts, Luciole, portal and session-specific application defaults |
 
 Start with a fresh account. The shell profile is selected per desktop, but GUI overrides, GTK, Kitty and other application settings are shared. Back up your personal settings first. The copy below makes numbered backups of files it replaces, including any existing `mimeapps.list`. Merge any custom application associations you want to keep.
@@ -33,7 +33,7 @@ Start with a fresh account. The shell profile is selected per desktop, but GUI o
 Run the installation blocks in Bash. If your login shell is Fish, start `bash` first.
 
 ```sh
-sudo pacman -Syu --needed umbriel noctalia luciole swash kitty fastfetch btop \
+sudo pacman -Syu --needed umbriel noctalia luciole kitty fastfetch btop \
   xdg-desktop-portal-umbriel xdg-desktop-portal-gtk xdg-terminal-exec \
   xdg-utils xdg-user-dirs gtk3 adw-gtk-theme gnome-keyring upower kanshi \
   cachyos-settings cachyos-wallpapers cachyos-packageinstaller \
@@ -96,7 +96,7 @@ The Umbriel greeter preset selects the session and uses the lock screen wallpape
 | Super+R, Super+Shift+R | Cycle window sizes forward or backward |
 | Super+Q, Super+F, Super+M | Close, toggle fullscreen or maximize |
 | Super+T, Super+Shift+T, Super+P | Toggle floating, switch focus between floating and tiled windows, or pin |
-| Print, Super+Print | Edit a region or the whole screen in [Swash](screenshots/swash.png). Save or copy from the editor |
+| Print, Super+Print | Edit a region or the whole screen in [Noctalia](screenshots/annotate.png). Done copies the image. Save also writes it to Pictures. |
 
 **Tabs** · In scrolling mode, press **Super+,** or **Super+.** to move a window into the left or right column. Add Ctrl to pull a neighbor into the current column. **Super+G** toggles the group between stacked windows and tabs. Switch tabs with **Super+Alt+Left/Right**. Add Shift to move the entire column.
 
